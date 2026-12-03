@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Ethan Lemler | Portfolio</title>
+  <link rel="icon" type="image/jpeg" href="suit.jpg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+  <!-- Navigation hamburger icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <div class="navbar" id="myNavbar">
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact Me</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+      <i class="fa fa-bars"></i>
+    </a>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero-image" style="background-image: url('suit.jpg');">
+    <div class="hero-text">
+      <h1>My Portfolio</h1>
+      <h2>Ethan Lemler</h2>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" class="background-black">
+    <h1>About</h1>
+    <div class="flexbox-container">
+      <div class="row">
+        <div class="column-2">
+          <p>I am a political science and communications student at the University of Pittsburgh, set to graduate in May of 2027. Along with my double major, I also have certificates in Writing For the Professions, and Television Broadcasting. At Pitt, I have been a member of our school's hurling team, and have served as Vice President, as well as recruitment chair. I have four years of experience as a broadcast associate with Pitt Studios ACC Network, and also worked one season as a media relations intern for the Pittsburgh Pirates.</p>
+        </div>
+
+        <div class="column-2">
+          <img src="PiratePicMyself.jpg" width="100%" alt="Ethan at PNC Park on opening day of the 2026 Pirates season">
+          <div class="caption">Opening day for the Pirates 2026 season.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="background-white">
+    <h1>Portfolio</h1>
+
+    <p>The following are projects I completed as a member of The University of Pittsburgh's Technical Writing course.</p>
+
+    <div class="flexbox-container">
+      <div class="row">
+        <div class="column-3">
+          <h3>Proposal</h3>
+          <p>A proposal to The University of Pittsburgh regarding the implementation of a budget-friendly grocery store in the Oakland area.</p>
+          <a class="modal-button" href="https://docs.google.com/document/d/1gm0R-TooYpCL55E4JskF_TBm_IcE6_TM_ug55AHBQNQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Learn More</a>
+        </div>
+
+        <div class="column-3">
+          <h3>Usability Study</h3>
+          <p>A usability study and report about my team's AI chatbot, GameCoach.</p>
+          <a class="modal-button" href="https://docs.google.com/document/d/1Hlt5_4HQnkhMdY2bH73c8oeQzLqclkC6tZy0bo_pDCM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Learn More</a>
+        </div>
+
+        <div class="column-3">
+          <h3>Oral Presentation</h3>
+          <p>A presentation on the topic of sports gambling becoming an epidemic and needing stricter regulations.</p>
+          <a class="modal-button" href="https://docs.google.com/presentation/d/1DiHOiVeGdVoeGk-KFqYDGLqi_uzVRSqDLTCJPCH7V3M/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="background-black">
+    <h1>Gallery</h1>
+    <div class="flexbox-container">
+      <div class="row">
+        <div class="column-2">
+          <img src="Infographic2.jpeg" width="98%" alt="Infographic showing that baseball is in its golden age">
+          <div class="caption">An infographic proving baseball is in its golden age.</div>
+        </div>
+
+        <div class="column-2">
+          <img src="SafetyDocument1.jpeg" width="98%" alt="Safety document about the dangers of working at a live sporting event">
+          <div class="caption">A safety document documenting the dangers of working at a live sporting event.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="background-white">
+    <h1>Contact Me</h1>
+    <div class="flexbox-container">
+      <div class="row">
+        <div class="column-2">
+          <img src="HurlingPicture.jpeg" width="100%" alt="Ethan playing hurling with the Pitt hurling team">
+        </div>
+        <div class="column-2">
+          <p>You can reach me at ERL120@pitt.edu for any inquiries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="logo">
+    <img src="fuego.jpg" alt="Pitt Fuego Flame" width="25%">
+    <p><b>generated by <a href="https://pitt-fuego.github.io/Pitt-Fuego-Coding-Tools/">Pitt Fuego</a></b></p>
+    <p><em>Why make a spark when you can light a fire?</em></p>
+  </div>
+
+  <!-- Responsive navbar toggle -->
+  <script>
+    function myFunction() {
+      var x = document.getElementById("myNavbar");
+      if (x.className === "navbar") {
+        x.className += " responsive";
+      } else {
+        x.className = "navbar";
+      }
+    }
+  </script>
+
+</body>
+</html>
